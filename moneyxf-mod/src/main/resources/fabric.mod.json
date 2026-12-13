@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "moneyfx",
+  "version": "1.0.0",
+  "name": "MoneyFX",
+  "description": "Animations when someone pays you big money on DonutSMP.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.moneyfx.MoneyFxClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
